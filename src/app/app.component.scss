@@ -1,0 +1,27 @@
+.barra {
+  background-color: #02156b;
+  color: white;
+  padding: 15px;
+  max-width: 100%;
+  box-sizing: border-box;
+  height: auto + 20px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+
+  ul{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li{
+    margin-right: 20px;
+
+    a{
+        color: white;
+        text-decoration:solid;
+    }
+  }
+}

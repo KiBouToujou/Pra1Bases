@@ -1,0 +1,43 @@
+<div class="estructuras-container">
+
+
+  <h3>Ejemplo de ngIf</h3>
+  <p *ngIf="mostrarMensaje; else noMensaje">
+    ¡Este mensaje se muestra porque <code>mostrarMensaje</code> es true!
+  </p>
+  <ng-template #noMensaje>
+    <p>El mensaje está oculto.</p>
+  </ng-template>
+  <button class="btn btn-sm btn-primary mt-2" (click)="mostrarMensaje = !mostrarMensaje">
+    Alternar mensaje
+  </button>
+
+  <hr>
+
+  <h3>Ejemplo de ngFor</h3>
+  <p>Lista de frutas:</p>
+  <ul>
+  <li *ngFor="let fruta of frutas.slice(0, frutamas)">{{ fruta }}</li>
+  </ul>
+    <button class="btn btn-sm btn-secondary mt-2" 
+            (click)="frutamas = frutamas + 1" 
+            [disabled]="frutamas >= frutas.length">
+    Una más
+    </button>
+
+  <hr>
+
+  <h3>Ejemplo de ngSwitch</h3>
+  <p>Color seleccionado: {{ colorSeleccionado }}</p>
+  <div [ngSwitch]="colorSeleccionado">
+    <p *ngSwitchCase="'rojo'">Has seleccionado rojo 🔴</p>
+    <p *ngSwitchCase="'verde'">Has seleccionado verde 🟢</p>
+    <p *ngSwitchCase="'azul'">Has seleccionado azul 🔵</p>
+    <p *ngSwitchDefault>Color no reconocido</p>
+  </div>
+
+  <button class="btn btn-sm btn-secondary mt-2" (click)="colorSeleccionado = 'rojo'">Rojo</button>
+  <button class="btn btn-sm btn-secondary mt-2" (click)="colorSeleccionado = 'verde'">Verde</button>
+  <button class="btn btn-sm btn-secondary mt-2" (click)="colorSeleccionado = 'azul'">Azul</button>
+
+</div>

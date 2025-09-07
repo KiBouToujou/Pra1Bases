@@ -1,0 +1,15 @@
+@import 'src/styles.scss';
+
+.container {
+  margin-top: 80px;
+
+  h1 {
+    color: $primary-color;
+    text-align: center;
+  }
+
+  p {
+    color: $secondary-color;
+    text-align: center;
+  }
+}

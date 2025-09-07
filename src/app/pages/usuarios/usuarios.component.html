@@ -1,0 +1,20 @@
+<div class="usuarios-container">
+  <h2>Lista de Usuarios</h2>
+  
+  <div *ngIf="usuarios.length > 0; else cargando">
+    <ul>
+      <li *ngFor="let usuario of usuarios">
+        <div class="tarjeta-usuario">
+          <h3>{{ usuario.name }}</h3>
+          <p><strong>Username:</strong> {{ usuario.username }}</p>
+          <p><strong>Email:</strong> {{ usuario.email }}</p>
+          <p><strong>Teléfono:</strong> {{ usuario.phone }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <ng-template #cargando>
+    <p>Cargando lista de usuarios...</p>
+  </ng-template>
+</div>
